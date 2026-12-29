@@ -1,141 +1,35 @@
+# Daniel Rosa
 
-# Olá! Eu sou Daniel Rosa 👋
+**Perito judicial em Tecnologia da Informação · Computação forense**
 
-### Tecnologia da Informação | Salesforce Agentforce | Automação com IA | Perícia Digital
+Aprovado na seleção do **Mestrado em Ciência da Computação da Universidade Federal de Sergipe (UFS)** para ingresso em 2027.1. [Resultado da seleção · Edital 04/2026, p. 3](https://www.sigaa.ufs.br/sigaa/public/noticias/anexo?origem=site&noticia=849303650&lc=pt_BR)
 
-Sou profissional de Tecnologia da Informação, formado em Análise e Desenvolvimento de Sistemas, com experiência em desenvolvimento web, infraestrutura, suporte técnico e perícia judicial digital.
+[Site profissional](https://www.danielrosaperito.com.br/) · [Currículo Lattes](https://lattes.cnpq.br/6644215389249821) · [ORCID](https://orcid.org/0009-0006-4207-6101) · [LinkedIn](https://www.linkedin.com/in/daniel-rosa-ti/)
 
-Atualmente, estou ampliando minha atuação para **Salesforce CRM, Agentforce e Salesforce Flow**, desenvolvendo soluções de atendimento, automação comercial e Inteligência Artificial.
+## Perícia digital e pesquisa
 
----
+**Que registros ligam um aceite eletrônico à versão do contrato apresentada em juízo?**
 
-## 🚀 Meu projeto em destaque — SmartTech AI
+Quando uma contratação é contestada, comparo os [registros do sistema](https://www.danielrosaperito.com.br/pericia/logs-e-registros-de-sistemas) com o documento, os dados da [assinatura eletrônica](https://www.danielrosaperito.com.br/pericia/assinaturas-eletronicas) e, quando disponíveis, os registros de [biometria e prova de vida](https://www.danielrosaperito.com.br/pericia/biometria-facial-e-prova-de-vida). No laudo, explico como fiz a análise, quais conclusões os dados sustentam e quais dúvidas permanecem.
 
-### 🤖 Agente de IA integrado ao Salesforce CRM
+Sou bacharel em Direito e tecnólogo em Análise e Desenvolvimento de Sistemas. Meus interesses de pesquisa incluem a integridade de evidências digitais e a recuperação de informação em textos jurídicos.
 
-Desenvolvi o **SmartTech AI**, um projeto autoral de atendimento e pré-vendas com agente de IA desenvolvido no Salesforce Agentforce.
+## Projetos autorais
 
-O agente permite:
+### DR Radar Pericial
 
-- ✅ Atendimento inteligente com Agentforce Builder
-- ✅ Consultas de produtos e preços no Salesforce
-- ✅ Automações utilizando Salesforce Flow
-- ✅ Registro automático de Leads mediante consentimento
-- ✅ Integração com Salesforce Embedded Messaging
-- ✅ Testes funcionais e validação dos registros no CRM
-- ✅ Publicação da interface no GitHub Pages
+Desenvolvi o DR Radar para acompanhar publicações do Diário de Justiça Eletrônico Nacional (DJEN). O programa em Python cruza os resultados de buscas por nome e por número de processo e sinaliza menções para conferência. No painel que desenvolvi com React e Supabase, acompanho publicações e eventos periciais por tribunal.
 
-**Ambiente demonstrativo com produtos e dados fictícios.**
+[Software no Zenodo · DOI 10.5281/zenodo.25158091](https://doi.org/10.5281/zenodo.25158091) · [Atualizações públicas do Radar](https://www.danielrosaperito.com.br/#noticias)
 
-### 🌐 Experimente o agente
+### DR Oportunidades
 
-[![Testar SmartTech AI](https://img.shields.io/badge/TESTAR%20AGENTE%20DE%20IA-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)](https://daniel2000x.github.io/smarttech-agentforce-portfolio/)
+O **DR Radar Opportunities** identifica publicações com indícios de demanda por assistência técnica pericial. Ele destaca menções a quesitos, assistentes técnicos e prazos, organiza os resultados por prioridade e indica quando a busca ficou incompleta. O relatório traz o link da publicação original, quando disponível.
 
-[![Ver Projeto](https://img.shields.io/badge/VER%20CÓDIGO%20NO%20GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/daniel2000x/smarttech-agentforce-portfolio)
+> **Uma questão de pesquisa** · Como distinguir uma intimação para apresentar quesitos de um aviso de que o prazo já terminou? Os dois textos podem conter as mesmas palavras. Para avaliar a triagem, interessa medir tanto os alertas indevidos quanto as publicações relevantes que o sistema deixou passar.
 
----
+### [Daniel Rosa Perito](https://www.danielrosaperito.com.br/)
 
-## 🛠️ Tecnologias que utilizo
+No meu site, apresento [12 áreas de exame](https://www.danielrosaperito.com.br/#explorar-pericia) e descrevo [as etapas de uma perícia](https://www.danielrosaperito.com.br/#como-funciona). O [mapa de nomeações](https://www.danielrosaperito.com.br/#cobertura) mostra as localidades em que fui nomeado e recebe atualizações do DR Radar.
 
-### 💻 Desenvolvimento
-
-<p>
-  <img align="center" alt="JavaScript" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="HTML5" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS3" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="TypeScript" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg">
-  <img align="center" alt="React" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="PHP" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
-  <img align="center" alt="Git" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
-  <img align="center" alt="Linux" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg">
-</p>
-
-### ☁️ Salesforce e Inteligência Artificial
-
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
-![Agentforce](https://img.shields.io/badge/Agentforce-0176D3?style=for-the-badge)
-![Salesforce Flow](https://img.shields.io/badge/Salesforce%20Flow-00A1E0?style=for-the-badge)
-![CRM](https://img.shields.io/badge/CRM-0C766E?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-4B32C3?style=for-the-badge)
-
-**Conhecimentos práticos:**
-- Agentforce Builder
-- Salesforce Flow
-- Salesforce CRM
-- Embedded Messaging
-- Automação e integração de processos
-- Configuração de agentes de IA
-
-### 🔐 Perícia Digital e Cibersegurança
-
-- Perícia judicial em informática
-- Assinaturas eletrônicas e digitais
-- Evidências digitais e integridade de documentos
-- Blockchain
-- Análise de sistemas e segurança da informação
-
----
-
-## 📊 Estatísticas do GitHub
-
-<details>
-<summary>📈 Clique para visualizar minhas estatísticas</summary>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=daniel2000x&show_icons=true&theme=tokyonight&include_all_commits=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daniel2000x&layout=compact&langs_count=6&theme=tokyonight"/>
-</p>
-
-</details>
-
----
-
-## 🐍 Minha cobrinha de contribuições
-
-![Snake animation](https://github.com/daniel2000x/daniel2000x/blob/output/github-contribution-grid-snake.svg)
-
----
-
-## 🎯 Áreas de interesse profissional
-
-- Salesforce Developer Júnior
-- Salesforce Administrator Júnior
-- Analista Salesforce / CRM
-- Agentforce e automações com Inteligência Artificial
-- Desenvolvimento de sistemas
-- Infraestrutura e suporte técnico
-- Perícia Digital e Cibersegurança
-
----
-
-## 🌐 Minhas redes sociais
-
-<p>
-<a href="https://www.youtube.com/channel/UCded-7cxfU8wMAj_X2eHiTQ">
-<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
-</a>
-
-<a href="https://www.instagram.com/dan_opt/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-</a>
-
-<a href="https://discord.gg/DanielRosa#1286">
-<img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white">
-</a>
-
-<a href="https://www.linkedin.com/in/daniel-rosa-ti/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-</p>
-
-### 🔗 Meus sites
-
-🌐 [Portfólio Salesforce / Agentforce](https://daniel2000x.github.io/smarttech-agentforce-portfolio/)
-
-⚖️ [Site profissional de Perícia Judicial](https://www.danielrosaperito.com.br)
-
-💻 [Meus repositórios](https://github.com/daniel2000x?tab=repositories)
-
----
-
-### 💡 Tecnologia, automação e investigação digital para resolver problemas reais.
+[Código do site no GitHub](https://github.com/daniel2000x/daniel-rosa-perito)
